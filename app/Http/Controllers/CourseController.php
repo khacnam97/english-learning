@@ -18,7 +18,6 @@ class CourseController extends Controller
             }
         }
         $courses = $query->paginate(6);
-//        dd($courses);
         $categories = Category::all();
 
         return view('courses.index', compact('courses', 'categories'));

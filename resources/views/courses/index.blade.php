@@ -33,7 +33,7 @@
                             <h5 class="card-title">{{ $course->title }}</h5>
                             <p>{{ Str::limit($course->description, 100) }}</p>
                             <p><strong>Level:</strong> {{ ucfirst($course->level) }}</p>
-                            <p><strong>Tag:</strong> {{$course->category->name }}</p>
+                            <p><strong>Tag:</strong> {{$course->category->name ?? 'No category' }}</p>
 
                             {{-- Hiển thị bài học --}}
                             @if($course->lessons->count())
